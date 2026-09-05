@@ -46,7 +46,7 @@
             // pctCanhao
             // 
             pctCanhao.Image = (Image)resources.GetObject("pctCanhao.Image");
-            pctCanhao.Location = new Point(-7, 376);
+            pctCanhao.Location = new Point(26, 348);
             pctCanhao.Name = "pctCanhao";
             pctCanhao.Size = new Size(125, 62);
             pctCanhao.SizeMode = PictureBoxSizeMode.Zoom;
@@ -55,14 +55,14 @@
             // 
             // pctBala
             // 
+            pctBala.BackColor = Color.Transparent;
             pctBala.Image = (Image)resources.GetObject("pctBala.Image");
-            pctBala.Location = new Point(-47, 207);
+            pctBala.Location = new Point(119, 327);
             pctBala.Name = "pctBala";
-            pctBala.Size = new Size(64, 57);
+            pctBala.Size = new Size(30, 30);
             pctBala.SizeMode = PictureBoxSizeMode.Zoom;
             pctBala.TabIndex = 1;
             pctBala.TabStop = false;
-            pctBala.Click += pctBala_Click;
             // 
             // lblVx
             // 
@@ -98,22 +98,22 @@
             // 
             // buttonAtirar
             // 
-            buttonAtirar.Location = new Point(52, 137);
+            buttonAtirar.Location = new Point(119, 159);
             buttonAtirar.Name = "buttonAtirar";
-            buttonAtirar.Size = new Size(94, 29);
+            buttonAtirar.Size = new Size(104, 50);
             buttonAtirar.TabIndex = 6;
-            buttonAtirar.Text = "Atirar";
+            buttonAtirar.Text = "ATIRAR";
             buttonAtirar.UseVisualStyleBackColor = true;
             buttonAtirar.Click += buttonAtirar_Click;
             // 
             // lblAlturaMax
             // 
             lblAlturaMax.AutoSize = true;
-            lblAlturaMax.Location = new Point(-70, 353);
+            lblAlturaMax.Location = new Point(216, 44);
             lblAlturaMax.Name = "lblAlturaMax";
-            lblAlturaMax.Size = new Size(106, 20);
+            lblAlturaMax.Size = new Size(125, 20);
             lblAlturaMax.TabIndex = 7;
-            lblAlturaMax.Text = "Altura máxima";
+            lblAlturaMax.Text = "ALTURA MÁXIMA";
             // 
             // timerSimulacao
             // 

@@ -21,10 +21,18 @@ namespace SimuladorCanhao
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            origemX = pctCanhao.Location.X + pctCanhao.Width;
-            origemY = pctCanhao.Location.Y + (pctCanhao.Height / 2);
+            origemX = pctCanhao.Location.X + (int)(pctCanhao.Width * 0.55);
+            origemY = pctCanhao.Location.Y + (int)(pctCanhao.Height * 0.15);
 
-            pctBala.Location = new System.Drawing.Point(origemX, origemY);
+            pctBala.Size = new Size(30, 30);
+
+            Bitmap balaBitmap = new Bitmap(pctBala.Image);
+            balaBitmap.MakeTransparent(Color.White);
+            pctBala.Image = balaBitmap;
+
+
+            pctBala.Location = new Point(origemX, origemY);
+            pctBala.BringToFront();
         }
 
         private void buttonAtirar_Click(object sender, EventArgs e)
@@ -48,10 +56,11 @@ namespace SimuladorCanhao
             double escalaX = (alcance > 0) ? espacoX / alcance : espacoX;
             double escalaY = (alturaMaxima > 0) ? espacoY / alturaMaxima : espacoY;
 
-            escala = Math.Min(escalaX, escalaY); 
+            escala = Math.Min(escalaX, escalaY);
 
             tempoDecorrido = 0;
             pctBala.Location = new System.Drawing.Point(origemX, origemY);
+            pctBala.BringToFront();          
             timerSimulacao.Start();
         }
 
@@ -77,11 +86,6 @@ namespace SimuladorCanhao
             }
 
             pctBala.Location = new System.Drawing.Point(pixelX, pixelY);
-        }
-
-        private void pctBala_Click(object sender, EventArgs e)
-        {
-
         }
     }
 }
